@@ -3,7 +3,7 @@
 - DDragon ID: `Akali`
 - ロール: Assassin
 - リソース: 気
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: 刺客の刻印
 

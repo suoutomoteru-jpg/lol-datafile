@@ -3,7 +3,7 @@
 - DDragon ID: `Gangplank`
 - ロール: Fighter
 - リソース: マナ
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: 背水の銃剣
 

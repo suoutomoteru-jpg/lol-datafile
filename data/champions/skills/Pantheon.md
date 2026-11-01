@@ -3,7 +3,7 @@
 - DDragon ID: `Pantheon`
 - ロール: Fighter/Assassin
 - リソース: マナ
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: 定命の意志
 

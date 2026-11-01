@@ -3,7 +3,7 @@
 - DDragon ID: `Riven`
 - ロール: Fighter/Assassin
 - リソース: なし
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: ルーンブレード
 

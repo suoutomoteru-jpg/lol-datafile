@@ -3,7 +3,7 @@
 - DDragon ID: `TahmKench`
 - ロール: Tank/Support
 - リソース: マナ
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: 舌慣らし
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Belveth`
 - ロール: Fighter
 - リソース: なし
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: 死のラベンダー
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Kassadin`
 - ロール: Assassin/Mage
 - リソース: マナ
-- patch: `16.20.1`
+- patch: `16.21.1`
 
 ## パッシブ: ヴォイドストーン
 
