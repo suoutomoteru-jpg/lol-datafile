@@ -3,7 +3,7 @@
 - DDragon ID: `Zed`
 - ロール: Assassin
 - リソース: 気
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: 弱者必衰
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Xerath`
 - ロール: Mage/Support
 - リソース: マナ
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: マナサージ
 

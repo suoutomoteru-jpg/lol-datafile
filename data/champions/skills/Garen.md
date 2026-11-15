@@ -3,7 +3,7 @@
 - DDragon ID: `Garen`
 - ロール: Fighter/Tank
 - リソース: なし
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: タフガイ
 

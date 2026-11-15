@@ -3,7 +3,7 @@
 - DDragon ID: `Pyke`
 - ロール: Support/Assassin
 - リソース: マナ
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: 沈みし者の力
 

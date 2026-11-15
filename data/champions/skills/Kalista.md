@@ -3,7 +3,7 @@
 - DDragon ID: `Kalista`
 - ロール: Marksman
 - リソース: マナ
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: 戦の所作
 

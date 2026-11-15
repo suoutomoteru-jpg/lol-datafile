@@ -3,7 +3,7 @@
 - DDragon ID: `Kennen`
 - ロール: Mage
 - リソース: 気
-- patch: `16.21.1`
+- patch: `16.22.1`
 
 ## パッシブ: 嵐の刻印
 
