@@ -3,7 +3,7 @@
 - DDragon ID: `Thresh`
 - ロール: Support/Tank
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 魂の束縛
 

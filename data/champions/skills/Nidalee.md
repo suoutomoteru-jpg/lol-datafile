@@ -3,7 +3,7 @@
 - DDragon ID: `Nidalee`
 - ロール: Assassin/Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 品定め
 

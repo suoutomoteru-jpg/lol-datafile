@@ -3,7 +3,7 @@
 - DDragon ID: `Xayah`
 - ロール: Marksman
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: クリーンカット
 

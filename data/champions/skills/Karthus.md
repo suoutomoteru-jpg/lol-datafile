@@ -3,7 +3,7 @@
 - DDragon ID: `Karthus`
 - ロール: Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 怨嗟の叫び
 

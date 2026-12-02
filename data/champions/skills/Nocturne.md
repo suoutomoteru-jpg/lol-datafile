@@ -3,7 +3,7 @@
 - DDragon ID: `Nocturne`
 - ロール: Fighter/Assassin
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 夢幻斬
 

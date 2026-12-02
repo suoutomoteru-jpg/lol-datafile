@@ -3,7 +3,7 @@
 - DDragon ID: `Teemo`
 - ロール: Marksman/Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: やぶからヨードル
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Illaoi`
 - ロール: Fighter/Tank
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 旧神の預言者
 

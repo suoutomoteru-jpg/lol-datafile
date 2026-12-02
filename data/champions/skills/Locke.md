@@ -3,7 +3,7 @@
 - DDragon ID: `Locke`
 - ロール: Assassin/Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: シルバー・ステイク
 

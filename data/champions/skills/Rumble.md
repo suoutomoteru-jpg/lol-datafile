@@ -3,7 +3,7 @@
 - DDragon ID: `Rumble`
 - ロール: Fighter/Mage
 - リソース: ヒート
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: ポンコツタイタン
 

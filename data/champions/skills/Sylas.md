@@ -3,7 +3,7 @@
 - DDragon ID: `Sylas`
 - ロール: Mage/Assassin
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: ペトリサイトバースト
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Varus`
 - ロール: Marksman/Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 復讐の化身
 

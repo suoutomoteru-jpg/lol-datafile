@@ -3,7 +3,7 @@
 - DDragon ID: `Sejuani`
 - ロール: Tank
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 極北の激憤
 

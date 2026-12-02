@@ -1,6 +1,6 @@
 # アイテム効果一覧
 
-DDragon patch: `16.22.1`
+DDragon patch: `16.23.1`
 
 ## B. F. ソード
 

@@ -3,7 +3,7 @@
 - DDragon ID: `Nunu`
 - ロール: Tank/Mage
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: フレヨルドの呼び声
 

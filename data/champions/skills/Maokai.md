@@ -3,7 +3,7 @@
 - DDragon ID: `Maokai`
 - ロール: Tank/Support
 - リソース: マナ
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 魔樹液
 

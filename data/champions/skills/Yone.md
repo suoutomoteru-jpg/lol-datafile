@@ -3,7 +3,7 @@
 - DDragon ID: `Yone`
 - ロール: Fighter/Assassin
 - リソース: つむじ風
-- patch: `16.22.1`
+- patch: `16.23.1`
 
 ## パッシブ: 狩鬼道
 
