@@ -3,7 +3,7 @@
 - DDragon ID: `Morgana`
 - ロール: Support/Mage
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: ソウルサイフォン
 

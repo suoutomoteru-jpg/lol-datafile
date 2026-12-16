@@ -3,7 +3,7 @@
 - DDragon ID: `Gnar`
 - ロール: Fighter/Tank
 - リソース: 怒り
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: ぷんすこ
 

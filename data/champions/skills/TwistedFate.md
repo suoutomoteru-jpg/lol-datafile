@@ -3,7 +3,7 @@
 - DDragon ID: `TwistedFate`
 - ロール: Mage/Marksman
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: イカサマダイス
 

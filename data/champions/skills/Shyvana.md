@@ -3,7 +3,7 @@
 - DDragon ID: `Shyvana`
 - ロール: Fighter/Tank
 - リソース: フューリー
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: スケールメイル
 

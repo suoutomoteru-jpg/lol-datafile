@@ -3,7 +3,7 @@
 - DDragon ID: `Ambessa`
 - ロール: Fighter/Assassin
 - リソース: 気
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: ドレイクハウンドの猛攻
 

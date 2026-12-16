@@ -3,7 +3,7 @@
 - DDragon ID: `Zac`
 - ロール: Tank/Fighter
 - リソース: なし
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: はぐれスライム
 

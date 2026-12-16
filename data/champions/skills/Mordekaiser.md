@@ -3,7 +3,7 @@
 - DDragon ID: `Mordekaiser`
 - ロール: Fighter/Mage
 - リソース: シールド
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 無窮の闇
 

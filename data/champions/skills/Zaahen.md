@@ -3,7 +3,7 @@
 - DDragon ID: `Zaahen`
 - ロール: Fighter
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 戦威修養
 

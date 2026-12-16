@@ -3,7 +3,7 @@
 - DDragon ID: `Renekton`
 - ロール: Fighter/Tank
 - リソース: フューリー
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 激情の支配
 

@@ -3,7 +3,7 @@
 - DDragon ID: `KogMaw`
 - ロール: Marksman/Mage
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: イカシアの自爆
 

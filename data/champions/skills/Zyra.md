@@ -3,7 +3,7 @@
 - DDragon ID: `Zyra`
 - ロール: Mage/Support
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 茨の楽園
 

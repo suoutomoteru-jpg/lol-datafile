@@ -3,7 +3,7 @@
 - DDragon ID: `Rell`
 - ロール: Tank/Support
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 革新の鬨
 

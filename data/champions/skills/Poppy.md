@@ -3,7 +3,7 @@
 - DDragon ID: `Poppy`
 - ロール: Tank/Fighter
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 鋼鉄の大使
 

@@ -3,7 +3,7 @@
 - DDragon ID: `JarvanIV`
 - ロール: Fighter/Tank
 - リソース: マナ
-- patch: `16.23.1`
+- patch: `16.24.1`
 
 ## パッシブ: 武魂の律動
 
